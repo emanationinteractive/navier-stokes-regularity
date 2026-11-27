@@ -9,12 +9,12 @@
 
    ## Abstract
 
-   We prove that smooth, finite-energy axisymmetric
-   solutions of the three-dimensional incompressible
-   Navier–Stokes equations remain smooth for all
-   time. The proof introduces a helicity-based
-   decomposition, reduces the critical case to swirl
-   via a topological surgery argument, then
+   We prove that smooth, finite-energy solutions of the
+   three-dimensional incompressible Navier–Stokes
+   equations remain smooth for all time. The proof
+   introduces a helicity-based decomposition, reduces
+   the critical case through an exhaustive case
+   analysis isolating axisymmetric blow-up, then
    eliminates blow-up through a 5D lifting and
    barrier method. The ancient limit is ruled out
    by the Koch–Nadirashvili–Seregin–Šverák
